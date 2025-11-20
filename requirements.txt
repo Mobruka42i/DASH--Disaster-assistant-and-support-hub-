@@ -1,0 +1,16 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Login==0.6.3
+Flask-WTF==1.1.1
+Flask-SocketIO==5.3.6
+# PyMySQL==1.1.0  # Not needed for SQLite
+python-socketio==5.8.0
+eventlet==0.33.3
+WTForms==3.0.1
+Werkzeug==2.3.7
+python-dotenv==1.0.0
+requests==2.31.0
+geopy==2.3.0
+folium==0.14.0
+openai==0.28.1
+reportlab==4.0.4
